@@ -5,7 +5,7 @@ describe('assertNever', () => {
     const f = () => {
       assertNever(1 as never);
     };
-    expect(f).toThrowError();
+    expect(f).toThrow();
   });
 });
 
